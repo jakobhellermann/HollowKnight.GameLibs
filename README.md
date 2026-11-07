@@ -22,8 +22,8 @@ Game versions that use the speedrun community-maintained API builds/backports us
 | 1.5.12620 | 78 | netstandard2.1 |
 
 Published versions:
-- `1.0.0-hollowknight.1.2.2.1.api42hksr`
-- `1.0.0-hollowknight.1.4.3.2.api74hksr`
-- `1.0.0-hollowknight.1.3.1.5.api74hksr`
-- `1.0.0-hollowknight.1.5.78.11833.api77`
-- `1.0.0-hollowknight.1.5.12620.api78`
+- `1.0.1-hollowknight.1.2.2.1.api42hksr`
+- `1.0.1-hollowknight.1.4.3.2.api74hksr`
+- `1.0.1-hollowknight.1.3.1.5.api74hksr`
+- `1.0.1-hollowknight.1.5.78.11833.api77`
+- `1.0.1-hollowknight.1.5.12620.api78`
