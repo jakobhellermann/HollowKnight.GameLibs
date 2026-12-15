@@ -94,9 +94,8 @@ public record HollowKnightVersionInfo
         WindowsManifestId = 257781644874438846,
         MacManifestId = 6809616861563627670,
         LinuxManifestId = 708613018541602983,
-        // Until hk-modding/api#164 is merged and released there is no upstream build for this version.
         ModdingApi = new ModdingApiSource.Zip(
-            "https://raw.githubusercontent.com/jakobhellermann/HollowKnight.GameLibs/54c9be7e2ecbe0f34a504884bce2cad3403062fe/tmp/moddingapi-sfgrenade-96e0c12.zip")
+            "https://github.com/hk-modding/api/releases/download/1.5.12620-78/moddingapi.v78.windows.zip")
     };
 
     public sealed override string ToString() => Version;
