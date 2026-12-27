@@ -30,3 +30,6 @@ Published versions:
 - `1.0.2-hollowknight.1.3.1.5.api74hksr`
 - `1.0.2-hollowknight.1.5.78.11833.api77`
 - `1.0.2-hollowknight.1.5.12620.api78`
+## Example project
+
+An example mod making use of `HollowKnight.GameLibs` to build a mod targetting multiple game versions can be found at https://github.com/jakobhellermann/hkmod-GameLibsTemplate.
