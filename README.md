@@ -25,11 +25,11 @@ The `hksr`-suffixed modding API versions use the (partially backported from mode
 | 1.5.12620 | 78 | netstandard2.1 |
 
 Published versions:
-- `1.0.2-hollowknight.1.2.2.1.api42hksr`
-- `1.0.2-hollowknight.1.4.3.2.api74hksr`
-- `1.0.2-hollowknight.1.3.1.5.api74hksr`
-- `1.0.2-hollowknight.1.5.78.11833.api77`
-- `1.0.2-hollowknight.1.5.12620.api78`
+- `1.0.3-hollowknight.1.2.2.1.api42hksr`
+- `1.0.3-hollowknight.1.4.3.2.api74hksr`
+- `1.0.3-hollowknight.1.3.1.5.api74hksr`
+- `1.0.3-hollowknight.1.5.78.11833.api77`
+- `1.0.3-hollowknight.1.5.12620.api78`
 ## Example project
 
 An example mod making use of `HollowKnight.GameLibs` to build a mod targetting multiple game versions can be found at https://github.com/jakobhellermann/hkmod-GameLibsTemplate.
