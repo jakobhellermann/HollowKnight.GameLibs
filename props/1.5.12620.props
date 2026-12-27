@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <GameLibsAssembly Include="Accessibility" />
+    <GameLibsAssembly Include="Assembly-CSharp" Publicize="true" />
+    <GameLibsAssembly Include="Assembly-CSharp-firstpass" Publicize="true" />
+    <GameLibsAssembly Include="ConditionalExpression" />
+    <GameLibsAssembly Include="GalaxyCSharp" />
+    <GameLibsAssembly Include="MMHOOK_Assembly-CSharp" />
+    <GameLibsAssembly Include="MMHOOK_PlayMaker" />
+    <GameLibsAssembly Include="MMHOOK_TeamCherry.BuildBot" />
+    <GameLibsAssembly Include="MMHOOK_TeamCherry.Cinematics" />
+    <GameLibsAssembly Include="MMHOOK_TeamCherry.Localization" />
+    <GameLibsAssembly Include="MMHOOK_TeamCherry.NestedFadeGroup" />
+    <GameLibsAssembly Include="MMHOOK_TeamCherry.SharedUtils" />
+    <GameLibsAssembly Include="MMHOOK_TeamCherry.TK2D" />
+    <GameLibsAssembly Include="Mono.Cecil" />
+    <GameLibsAssembly Include="Mono.Cecil.Mdb" />
+    <GameLibsAssembly Include="Mono.Cecil.Pdb" />
+    <GameLibsAssembly Include="Mono.Cecil.Rocks" />
+    <GameLibsAssembly Include="Mono.Posix" />
+    <GameLibsAssembly Include="Mono.Security" />
+    <GameLibsAssembly Include="Mono.WebBrowser" />
+    <GameLibsAssembly Include="MonoMod.Backports" Condition="'$(TargetFrameworkIdentifier)' == '.NETFramework'" />
+    <GameLibsAssembly Include="MonoMod.Core" />
+    <GameLibsAssembly Include="MonoMod.ILHelpers" />
+    <GameLibsAssembly Include="MonoMod.RuntimeDetour" />
+    <GameLibsAssembly Include="MonoMod.Utils" />
+    <GameLibsAssembly Include="Newtonsoft.Json" />
+    <GameLibsAssembly Include="PlayMaker" Publicize="true" />
+    <GameLibsAssembly Include="System.ValueTuple" />
+    <GameLibsAssembly Include="TeamCherry.BuildBot" Publicize="true" />
+    <GameLibsAssembly Include="TeamCherry.Cinematics" Publicize="true" />
+    <GameLibsAssembly Include="TeamCherry.Localization" Publicize="true" />
+    <GameLibsAssembly Include="TeamCherry.NestedFadeGroup" Publicize="true" />
+    <GameLibsAssembly Include="TeamCherry.SharedUtils" Publicize="true" />
+    <GameLibsAssembly Include="TeamCherry.TK2D" Publicize="true" />
+    <GameLibsAssembly Include="Unity.InputSystem" />
+    <GameLibsAssembly Include="Unity.InputSystem.ForUI" />
+    <GameLibsAssembly Include="Unity.TextMeshPro" />
+    <GameLibsAssembly Include="UnityEngine" />
+    <GameLibsAssembly Include="UnityEngine.AIModule" />
+    <GameLibsAssembly Include="UnityEngine.AccessibilityModule" />
+    <GameLibsAssembly Include="UnityEngine.AndroidJNIModule" />
+    <GameLibsAssembly Include="UnityEngine.AnimationModule" />
+    <GameLibsAssembly Include="UnityEngine.AssetBundleModule" />
+    <GameLibsAssembly Include="UnityEngine.AudioModule" />
+    <GameLibsAssembly Include="UnityEngine.ClothModule" />
+    <GameLibsAssembly Include="UnityEngine.ClusterInputModule" />
+    <GameLibsAssembly Include="UnityEngine.ClusterRendererModule" />
+    <GameLibsAssembly Include="UnityEngine.ContentLoadModule" />
+    <GameLibsAssembly Include="UnityEngine.CoreModule" />
+    <GameLibsAssembly Include="UnityEngine.CrashReportingModule" />
+    <GameLibsAssembly Include="UnityEngine.DSPGraphModule" />
+    <GameLibsAssembly Include="UnityEngine.DirectorModule" />
+    <GameLibsAssembly Include="UnityEngine.GIModule" />
+    <GameLibsAssembly Include="UnityEngine.GameCenterModule" />
+    <GameLibsAssembly Include="UnityEngine.GraphicsStateCollectionSerializerModule" />
+    <GameLibsAssembly Include="UnityEngine.GridModule" />
+    <GameLibsAssembly Include="UnityEngine.HierarchyCoreModule" />
+    <GameLibsAssembly Include="UnityEngine.HotReloadModule" />
+    <GameLibsAssembly Include="UnityEngine.IMGUIModule" />
+    <GameLibsAssembly Include="UnityEngine.ImageConversionModule" />
+    <GameLibsAssembly Include="UnityEngine.InputForUIModule" />
+    <GameLibsAssembly Include="UnityEngine.InputLegacyModule" />
+    <GameLibsAssembly Include="UnityEngine.InputModule" />
+    <GameLibsAssembly Include="UnityEngine.JSONSerializeModule" />
+    <GameLibsAssembly Include="UnityEngine.LocalizationModule" />
+    <GameLibsAssembly Include="UnityEngine.MarshallingModule" />
+    <GameLibsAssembly Include="UnityEngine.MultiplayerModule" />
+    <GameLibsAssembly Include="UnityEngine.ParticleSystemModule" />
+    <GameLibsAssembly Include="UnityEngine.PerformanceReportingModule" />
+    <GameLibsAssembly Include="UnityEngine.Physics2DModule" />
+    <GameLibsAssembly Include="UnityEngine.PhysicsModule" />
+    <GameLibsAssembly Include="UnityEngine.PropertiesModule" />
+    <GameLibsAssembly Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule" />
+    <GameLibsAssembly Include="UnityEngine.ScreenCaptureModule" />
+    <GameLibsAssembly Include="UnityEngine.ShaderVariantAnalyticsModule" />
+    <GameLibsAssembly Include="UnityEngine.SharedInternalsModule" />
+    <GameLibsAssembly Include="UnityEngine.SpriteMaskModule" />
+    <GameLibsAssembly Include="UnityEngine.SpriteShapeModule" />
+    <GameLibsAssembly Include="UnityEngine.StreamingModule" />
+    <GameLibsAssembly Include="UnityEngine.SubstanceModule" />
+    <GameLibsAssembly Include="UnityEngine.SubsystemsModule" />
+    <GameLibsAssembly Include="UnityEngine.TLSModule" />
+    <GameLibsAssembly Include="UnityEngine.TerrainModule" />
+    <GameLibsAssembly Include="UnityEngine.TerrainPhysicsModule" />
+    <GameLibsAssembly Include="UnityEngine.TextCoreFontEngineModule" />
+    <GameLibsAssembly Include="UnityEngine.TextCoreTextEngineModule" />
+    <GameLibsAssembly Include="UnityEngine.TextRenderingModule" />
+    <GameLibsAssembly Include="UnityEngine.TilemapModule" />
+    <GameLibsAssembly Include="UnityEngine.UI" />
+    <GameLibsAssembly Include="UnityEngine.UIElementsModule" />
+    <GameLibsAssembly Include="UnityEngine.UIModule" />
+    <GameLibsAssembly Include="UnityEngine.UmbraModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityAnalyticsCommonModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityAnalyticsModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityConnectModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityCurlModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityTestProtocolModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestAssetBundleModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestAudioModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestTextureModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestWWWModule" />
+    <GameLibsAssembly Include="UnityEngine.VFXModule" />
+    <GameLibsAssembly Include="UnityEngine.VRModule" />
+    <GameLibsAssembly Include="UnityEngine.VehiclesModule" />
+    <GameLibsAssembly Include="UnityEngine.VideoModule" />
+    <GameLibsAssembly Include="UnityEngine.VirtualTexturingModule" />
+    <GameLibsAssembly Include="UnityEngine.WindModule" />
+    <GameLibsAssembly Include="UnityEngine.XRModule" />
+    <GameLibsAssembly Include="XblPCSandbox" />
+    <GameLibsAssembly Include="com.rlabrecque.steamworks.net" />
+    <GameLibsAssembly Include="zlib.net" />
+  </ItemGroup>
+</Project>

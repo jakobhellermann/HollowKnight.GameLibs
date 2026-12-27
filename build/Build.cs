@@ -16,8 +16,11 @@ using System.IO;
 using System.IO.Compression;
 using System.Linq;
 using System.Reflection.PortableExecutable;
+using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using System.Xml;
+using System.Xml.Linq;
 
 partial class Build : FalloutBuild
 {
@@ -240,6 +243,49 @@ partial class Build : FalloutBuild
                 Log.Information("{Version}: replaced {Replaced} and added {Added} files from the Modding API", v, replaced, added);
             }
         });
+
+    static readonly string[] PlatformSpecificAssemblies =
+    [
+        "SharpDX", "SharpDX.DirectInput", "UnityEngine.AMDModule", "UnityEngine.ARModule", "UnityEngine.NVIDIAModule",
+        "XGamingRuntime",
+    ];
+
+    Target GenerateProps => _ => _
+        .Description("Generates props/<version>.props, which lists the assemblies a mod can reference from its own game install")
+        .After(DownloadModdingApi)
+        .Before(Package)
+        .Executes(() =>
+        {
+            foreach (HollowKnightVersionInfo v in GetTargetVersions())
+            {
+                AbsolutePath refDir = RootDirectory / "ref" / v;
+                Assert.True(refDir.DirectoryExists(), $"{refDir} does not exist, run DownloadDepots first");
+
+                IEnumerable<XElement> assemblies = refDir.GlobFiles("*.dll")
+                    .Select(f => f.NameWithoutExtension)
+                    .Where(name => !IsSystemAssembly(name) && !PlatformSpecificAssemblies.Contains(name))
+                    .Order(StringComparer.Ordinal)
+                    .Select(name => new XElement("GameLibsAssembly",
+                        new XAttribute("Include", name),
+                        ShouldPublicize(name) ? new XAttribute("Publicize", "true") : null,
+                        name == "MonoMod.Backports" ? new XAttribute("Condition", "'$(TargetFrameworkIdentifier)' == '.NETFramework'") : null));
+
+                XElement project = new("Project",
+                    new XElement("PropertyGroup", new XElement("AllowUnsafeBlocks", "True")),
+                    new XElement("ItemGroup", assemblies));
+
+                AbsolutePath propsFile = RootDirectory / "props" / $"{v}.props";
+                using XmlWriter writer = XmlWriter.Create(propsFile, new XmlWriterSettings { Indent = true, Encoding = new UTF8Encoding(false) });
+                project.Save(writer);
+                Log.Information("{Version}: wrote {File}", v, propsFile);
+            }
+        });
+
+    private static bool IsSystemAssembly(string name) =>
+        (name.StartsWith("System") && name != "System.ValueTuple") || name is "netstandard" or "mscorlib";
+
+    private static bool ShouldPublicize(string name) =>
+        name is "Assembly-CSharp" or "Assembly-CSharp-firstpass" or "PlayMaker" || name.StartsWith("TeamCherry.");
 
     private static bool IsManagedAssembly(AbsolutePath path)
     {

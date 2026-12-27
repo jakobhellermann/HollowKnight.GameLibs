@@ -40,7 +40,7 @@
 
   <ItemGroup>
     <None Include="README.md" Pack="true" PackagePath="doc/" />
-    <Content Include="HollowKnight.GameLibs.props" Pack="True" PackagePath="build/" />
+    <Content Include="props/$(TargetHollowKnightVersion).props" Pack="True" PackagePath="build/HollowKnight.GameLibs.props" />
   </ItemGroup>
 
   <ItemGroup>
@@ -94,7 +94,7 @@
     </PublicizeTask>
   </Target>
 
-  <!-- 
+  <!--
   TODO - add a hookgen target later, currently does not work but we don't have a way to distribute the generated hooks to players yet anyway
   Can refer to https://github.com/BadMagic100/Grime.GameLibs/blob/d1189a5858d77fb5000f7db00be73113ac62798c/Grime.GameLibs.csproj#L59 as a starting point
   -->

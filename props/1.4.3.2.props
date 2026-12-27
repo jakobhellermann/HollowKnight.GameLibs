@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <GameLibsAssembly Include="Assembly-CSharp" Publicize="true" />
+    <GameLibsAssembly Include="Assembly-CSharp-firstpass" Publicize="true" />
+    <GameLibsAssembly Include="ConditionalExpression" />
+    <GameLibsAssembly Include="MMHOOK_Assembly-CSharp" />
+    <GameLibsAssembly Include="MMHOOK_PlayMaker" />
+    <GameLibsAssembly Include="Mono.Cecil" />
+    <GameLibsAssembly Include="Mono.Security" />
+    <GameLibsAssembly Include="MonoMod.RuntimeDetour" />
+    <GameLibsAssembly Include="MonoMod.Utils" />
+    <GameLibsAssembly Include="Newtonsoft.Json" />
+    <GameLibsAssembly Include="PlayMaker" Publicize="true" />
+    <GameLibsAssembly Include="UnityEngine" />
+    <GameLibsAssembly Include="UnityEngine.AIModule" />
+    <GameLibsAssembly Include="UnityEngine.AccessibilityModule" />
+    <GameLibsAssembly Include="UnityEngine.AnimationModule" />
+    <GameLibsAssembly Include="UnityEngine.AssetBundleModule" />
+    <GameLibsAssembly Include="UnityEngine.AudioModule" />
+    <GameLibsAssembly Include="UnityEngine.ClothModule" />
+    <GameLibsAssembly Include="UnityEngine.ClusterInputModule" />
+    <GameLibsAssembly Include="UnityEngine.ClusterRendererModule" />
+    <GameLibsAssembly Include="UnityEngine.CoreModule" />
+    <GameLibsAssembly Include="UnityEngine.CrashReportingModule" />
+    <GameLibsAssembly Include="UnityEngine.DirectorModule" />
+    <GameLibsAssembly Include="UnityEngine.GameCenterModule" />
+    <GameLibsAssembly Include="UnityEngine.GridModule" />
+    <GameLibsAssembly Include="UnityEngine.IMGUIModule" />
+    <GameLibsAssembly Include="UnityEngine.ImageConversionModule" />
+    <GameLibsAssembly Include="UnityEngine.InputModule" />
+    <GameLibsAssembly Include="UnityEngine.JSONSerializeModule" />
+    <GameLibsAssembly Include="UnityEngine.Networking" />
+    <GameLibsAssembly Include="UnityEngine.ParticleSystemModule" />
+    <GameLibsAssembly Include="UnityEngine.ParticlesLegacyModule" />
+    <GameLibsAssembly Include="UnityEngine.PerformanceReportingModule" />
+    <GameLibsAssembly Include="UnityEngine.Physics2DModule" />
+    <GameLibsAssembly Include="UnityEngine.PhysicsModule" />
+    <GameLibsAssembly Include="UnityEngine.ScreenCaptureModule" />
+    <GameLibsAssembly Include="UnityEngine.SharedInternalsModule" />
+    <GameLibsAssembly Include="UnityEngine.SpatialTracking" />
+    <GameLibsAssembly Include="UnityEngine.SpriteMaskModule" />
+    <GameLibsAssembly Include="UnityEngine.SpriteShapeModule" />
+    <GameLibsAssembly Include="UnityEngine.StandardEvents" />
+    <GameLibsAssembly Include="UnityEngine.StyleSheetsModule" />
+    <GameLibsAssembly Include="UnityEngine.TerrainModule" />
+    <GameLibsAssembly Include="UnityEngine.TerrainPhysicsModule" />
+    <GameLibsAssembly Include="UnityEngine.TextRenderingModule" />
+    <GameLibsAssembly Include="UnityEngine.TilemapModule" />
+    <GameLibsAssembly Include="UnityEngine.Timeline" />
+    <GameLibsAssembly Include="UnityEngine.UI" />
+    <GameLibsAssembly Include="UnityEngine.UIElementsModule" />
+    <GameLibsAssembly Include="UnityEngine.UIModule" />
+    <GameLibsAssembly Include="UnityEngine.UNETModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityAnalyticsModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityConnectModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestAudioModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestTextureModule" />
+    <GameLibsAssembly Include="UnityEngine.UnityWebRequestWWWModule" />
+    <GameLibsAssembly Include="UnityEngine.VRModule" />
+    <GameLibsAssembly Include="UnityEngine.VehiclesModule" />
+    <GameLibsAssembly Include="UnityEngine.VideoModule" />
+    <GameLibsAssembly Include="UnityEngine.WebModule" />
+    <GameLibsAssembly Include="UnityEngine.WindModule" />
+    <GameLibsAssembly Include="zlib.net" />
+  </ItemGroup>
+</Project>

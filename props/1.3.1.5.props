@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <GameLibsAssembly Include="Assembly-CSharp" Publicize="true" />
+    <GameLibsAssembly Include="Assembly-CSharp-firstpass" Publicize="true" />
+    <GameLibsAssembly Include="ConditionalExpression" />
+    <GameLibsAssembly Include="MMHOOK_Assembly-CSharp" />
+    <GameLibsAssembly Include="MMHOOK_PlayMaker" />
+    <GameLibsAssembly Include="Mono.Cecil" />
+    <GameLibsAssembly Include="Mono.Security" />
+    <GameLibsAssembly Include="MonoMod.RuntimeDetour" />
+    <GameLibsAssembly Include="MonoMod.Utils" />
+    <GameLibsAssembly Include="Newtonsoft.Json" />
+    <GameLibsAssembly Include="PlayMaker" Publicize="true" />
+    <GameLibsAssembly Include="UnityEngine" />
+    <GameLibsAssembly Include="UnityEngine.Networking" />
+    <GameLibsAssembly Include="UnityEngine.UI" />
+    <GameLibsAssembly Include="zlib.net" />
+  </ItemGroup>
+</Project>
